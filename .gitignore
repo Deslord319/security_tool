@@ -49,3 +49,8 @@ scripts/e2e/artifacts/
 # Agent observer generated data
 agent-observer/_seed/
 agent-observer/data/
+
+# Signing identities and profiles (distribute externally)
+hapsigner/*.p12
+hapsigner/*.pem
+hapsigner/*.p7b
